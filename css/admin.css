@@ -1,0 +1,72 @@
+/* ============================================================
+   CanchaBook — Admin-specific styles
+   Most admin styles live in styles.css; this file holds
+   admin-only refinements and layout tweaks.
+   ============================================================ */
+
+/* Page header actions inside admin sections */
+.section-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.section-actions h2 { margin-bottom: 0; }
+
+/* Quick status pills inside bookings table */
+.status-cell { white-space: nowrap; }
+
+/* Payment method tag for manual bookings */
+.pay-tag {
+  font-size: .72rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--navy-900);
+  color: #fff;
+  letter-spacing: .03em;
+}
+.pay-tag.cash { background: #374151; }
+.pay-tag.deposit { background: #B45309; }
+
+/* Court maintenance block form */
+.maint-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+.maint-form .field { margin-bottom: 0; }
+.maint-list { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.maint-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--gray-soft);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: .85rem;
+}
+.maint-item .btn { min-height: 32px; padding: 4px 12px; font-size: .78rem; }
+
+/* Customer spend highlight */
+.spend-cell { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; white-space: nowrap; }
+
+/* Wide tables on desktop */
+@media (min-width: 1200px) {
+  .admin-content { padding: 32px 36px 40px; }
+}
+
+/* Print-friendly-ish report header */
+.report-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.report-summary .rs-item { min-width: 140px; }
+.report-summary .rs-label { font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
+.report-summary .rs-value { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: var(--navy-900); }
